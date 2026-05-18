@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!--    kbz with QR code-->
+    <record id="payment_acquirer_AyaPay" model="payment.acquirer">
+        <field name="name">AyaPay</field>
+        <field name="image_128" type="base64" file="aya_pay_gateway_msis/static/img/AyaPay.png"/>
+        <field name="display_as">AyaPay</field>
+        <field name="module_id" ref="base.module_aya_pay_gateway_msis"/>
+        <field name="description" type="html">
+            <p>
+                AyaPay is the easiest way to accept payments via AyaPay or credit cards.
+            </p>
+            <ul class="list-inline">
+                <li class="list-inline-item"><i class="fa fa-check"/>Online Payment</li>
+                <li class="list-inline-item"><i class="fa fa-check"/>Payment Status Tracking</li>
+            </ul>
+        </field>
+        <field name="provider">ayapay</field>
+        <!-- <field name="state">test</field> -->
+        <field name="pre_msg"><![CDATA[<p>You will be redirected to the AyaPay website after clicking on payment button.</p>]]></field>
+        <field name="redirect_form_view_id"/>
+        <field name="support_authorization">False</field>
+        <field name="support_fees_computation">False</field>
+        <field name="support_refund"></field>
+        <field name="support_tokenization">False</field>
+        <!-- <field name="merchant_code">200253</field>
+        <field name="app_id">kpdd03138c178d4dd790e9482e2baad8</field>
+        <field name="app_key">digitalzay@123</field>
+        <field name="timeout_express">5m</field>
+        <field name="notify_url">http://uat-admin.dzay.com.mm/payment/notify/AyaPay</field>
+        <field name="query_order_url">http://api.AyaPay.com/payment/gateway/uat/queryorder</field>
+         <field name="precreate_url">http://api.AyaPay.com/payment/gateway/uat/precreate</field> -->
+    </record>
+    
+</odoo>
